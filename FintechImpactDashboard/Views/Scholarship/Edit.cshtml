@@ -1,4 +1,5 @@
 ﻿@model FINTECHIMPACTDASHBOARD.Models.Scholarship
+@addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers
 
 <div class="scholarship-page">
     <div class="scholarship-card scholarship-form">
@@ -6,6 +7,7 @@
         <p>Update scholarship information.</p>
 
         <form asp-action="Edit" method="post">
+            <div asp-validation-summary="All" style="color:red"></div>
             <input type="hidden" asp-for="ScholarshipId" />
 
             <div class="form-group">
